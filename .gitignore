@@ -1,0 +1,17 @@
+# Go binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Go build
+bin/
+dist/
+
+# Go test
+*.test
+
+# IDE
+.vscode/
+.idea/
